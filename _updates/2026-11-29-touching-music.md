@@ -1,7 +1,7 @@
 ---
 title: "Touching Music"
 date: 2026-11-29
-permalink: /updates/touching-music-
+permalink: /updates/touching-music/
 show_excerpt: false
 excerpt: "I love drinks, I love food, and I love good service, but music is why I’m opening Pops."
 description: "Kells on getting back to live music and looking forward to hearing the Fresh Pops sound system for the first time."
