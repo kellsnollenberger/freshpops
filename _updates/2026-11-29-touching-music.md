@@ -20,9 +20,9 @@ I love drinks, I love food, and I love good service, but music is why I’m open
 
 For most of my life, I’ve been around live music pretty much every day. Over the last few months, I’ve sometimes gone weeks without hearing it, and a few times when I’ve come back after one of those breaks, I’ve caught myself taking a step back and thinking, “Oh yeah, this is why I’m doing this.”
 
-<div class="update-photo-lead" style="width: min(86%, 34rem); margin: clamp(1.75rem, 5vw, 3.25rem) 0 clamp(1.75rem, 5vw, 3.25rem) auto">
+<div class="update-photo-lead" style="width: min(100%, 34rem); margin: clamp(1.5rem, 4vw, 2.5rem) auto">
   <figure style="padding: 0; border: 0; overflow: hidden; background: #18090f">
-    <img src="/assets/images/updates/touching-music-horn.jpg" alt="A thin band of light inside the black speaker horn." width="616" height="359" loading="lazy" style="aspect-ratio: 1.65; object-fit: cover; object-position: 56% 52%; transform: scale(1.18); filter: saturate(.8) contrast(1.08)" />
+    <img src="/assets/images/updates/touching-music-horn.jpg" alt="A thin band of light inside the black speaker horn." width="616" height="359" loading="lazy" style="aspect-ratio: 616 / 359; object-fit: contain" />
   </figure>
 </div>
 
