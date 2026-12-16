@@ -12,16 +12,9 @@ Production website for **freshpops.nyc** on GitHub Pages.
 - Kitchen Lead applications go to `hiring@freshpops.nyc`. Keep upcoming roles marked **Coming soon** until their postings and application details are ready.
 - The shared header and footer link to `/careers/` as **Work With Us**.
 
-### Update the best-guess opening date
-Edit:
+### Maintain the public calendar
 
-- `_data/opening.yml`
-
-Fields:
-
-- `best_guess` (example: `"May 2026"`)
-- `last_updated` (example: `2026-02-27`)
-- `status_note` (short honest caveat)
+Edit `_data/calendar.yml`. Add a new entry to `events` with a quoted ISO date (`YYYY-MM-DD`), event time, title, type (e.g. special, live, listening), and public-facing note. The calendar starts at the current New York month, with month navigation and an agenda on mobile. Use one entry per event; publish only confirmed public events. The optional `opening: true` flag identifies opening weekend hours for the homepage.
 
 ### Add a new update post
 Create a new Markdown file in:
