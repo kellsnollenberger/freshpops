@@ -1,0 +1,45 @@
+---
+layout: default
+title: Calendar
+description: Upcoming live music, listening nights, and special events at Fresh Pops in Bed-Stuy, Brooklyn.
+---
+<main id="main" class="calendar-main">
+  <section class="container calendar-hero">
+    <h1>Calendar</h1>
+    <p>Live music, listening nights, and special events at Fresh Pops. 564 DeKalb Ave, Brooklyn.</p>
+  </section>
+  <section class="container calendar-shell" aria-labelledby="calendar-month">
+    <div class="calendar-toolbar">
+      <h2 id="calendar-month" aria-live="polite">Upcoming events</h2>
+      <div class="calendar-nav" hidden>
+        <button type="button" class="btn btn-secondary" id="calendar-prev" aria-label="Previous month">←</button>
+        <button type="button" class="btn btn-secondary" id="calendar-today">Today</button>
+        <button type="button" class="btn btn-secondary" id="calendar-next" aria-label="Next month">→</button>
+      </div>
+    </div>
+    <table class="calendar-grid" hidden>
+      <caption class="calendar-sr-only">Monthly event calendar</caption>
+      <thead><tr>{% assign weekdays = "Sun,Mon,Tue,Wed,Thu,Fri,Sat" | split: "," %}{% for day in weekdays %}<th scope="col">{{ day }}</th>{% endfor %}</tr></thead>
+      <tbody id="calendar-days"></tbody>
+    </table>
+    <div class="calendar-agenda" id="calendar-agenda">
+      {% assign events = site.data.calendar.events | sort: "date" %}
+      {% for event in events %}
+      <article class="agenda-item" id="event-{{ forloop.index }}" data-event-date="{{ event.date | escape }}" data-event-title="{{ event.title | escape }}" data-event-time="{{ event.time | escape }}" data-event-type="{{ event.type | escape }}">
+        <div class="agenda-date"><time datetime="{{ event.date }}">{{ event.date | date: "%a, %b %-d" }}</time></div>
+        <div class="agenda-copy">
+          <p class="agenda-meta">{{ event.time }}</p>
+          <h3>{{ event.title }}</h3>
+          <p>{{ event.note }}</p>
+        </div>
+      </article>
+      {% endfor %}
+      <p id="calendar-empty" hidden>No events announced for this month yet. Check back soon.</p>
+    </div>
+  </section>
+  <section class="container calendar-follow">
+    <p>Want to hear about upcoming shows?</p>
+    <a href="{{ '/#signup' | relative_url }}" class="btn btn-primary">Join Email Updates</a>
+  </section>
+</main>
+<script src="{{ '/assets/js/calendar.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
