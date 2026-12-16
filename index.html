@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Fresh Pops
-description: Fresh Pops is a music-first neighborhood bar at 564 DeKalb Ave in Bed-Stuy, Brooklyn, built around drinks, food, and live music. We are not open yet. Join the email list for the real opening updates.
+description: Fresh Pops is a music-first neighborhood bar at 564 DeKalb Ave in Bed-Stuy, Brooklyn. Drinks, food, and music. View the calendar and plan your visit.
 ---
 {% assign updates_sorted = site.updates | sort: 'date' | reverse %}
 {% assign latest_update = updates_sorted | first %}
@@ -57,13 +57,13 @@ description: Fresh Pops is a music-first neighborhood bar at 564 DeKalb Ave in B
     <div class="hero-copy-wrap">
       <p class="eyebrow">564 DeKalb Ave, Bed-Stuy, Brooklyn</p>
       <h1 id="home-headline">
-        A music-first Bed-Stuy bar.
+        <span data-opening-headline>Grand opening<br>Dec 18–20.</span>
       </h1>
       <p class="hero-tagline">
         Maybe <span id="newsday-word" class="newsday-word">Tuesday</span> will be your good newsday.
       </p>
       <p class="hero-subhead">
-        Fresh Pops is opening at 564 DeKalb Ave with drinks, food, and live music. We are not open yet. Join the email list for the real opening date, first-night details, and food and drink news.
+        A neighborhood bar and listening room in Bed-Stuy, Brooklyn. Come by for drinks, food, and music.
       </p>
 
       <ul class="proof-cues" aria-label="Fresh Pops highlights">
@@ -72,22 +72,21 @@ description: Fresh Pops is a music-first neighborhood bar at 564 DeKalb Ave in B
         <li>Real updates by email</li>
       </ul>
 
-      <aside class="opening-guess" aria-label="Best guess opening date">
-        <p class="opening-kicker">Current best guess opening date</p>
-        <p class="opening-date">
-          Best guess opening: <strong>{{ site.data.opening.best_guess }}</strong>
-          <span class="opening-inline-meta">
-            (last updated: {{ site.data.opening.last_updated | date: "%B %-d, %Y" }})
-          </span>
-        </p>
-        <p class="opening-meta">
-          {{ site.data.opening.status_note }}
-        </p>
+      <aside class="opening-guess opening-weekend" aria-label="Grand opening weekend hours">
+        <p class="opening-kicker">Grand opening weekend · December 18–20</p>
+        <dl class="opening-hours">
+          {% for event in site.data.calendar.events %}
+            {% if event.opening %}
+              <div><dt>{{ event.date | date: "%A, %b %-d" }}</dt><dd>{{ event.time }}</dd></div>
+            {% endif %}
+          {% endfor %}
+        </dl>
+        <p class="opening-meta">564 DeKalb Ave, Brooklyn</p>
       </aside>
 
       <div class="hero-actions">
-        <a href="#signup" class="btn btn-primary">Join Email Updates</a>
-        <a href="{{ '/updates/' | relative_url }}" class="btn btn-secondary">Read Build Updates</a>
+        <a href="{{ '/calendar/' | relative_url }}" class="btn btn-primary">See Calendar</a>
+        <a href="#visit" class="btn btn-secondary">Plan Your Visit</a>
       </div>
       {% if latest_update %}
         <p class="hero-latest-update">
@@ -98,7 +97,7 @@ description: Fresh Pops is a music-first neighborhood bar at 564 DeKalb Ave in B
         </p>
       {% endif %}
       <p class="hero-ig-note">
-        Want extra behind-the-scenes bits? <a href="{{ site.instagram_url }}" target="_blank" rel="noreferrer noopener">Follow on Instagram</a>.
+        For more from the bar, <a href="{{ site.instagram_url }}" target="_blank" rel="noreferrer noopener">follow us on Instagram</a>.
       </p>
     </div>
   </section>
@@ -107,9 +106,9 @@ description: Fresh Pops is a music-first neighborhood bar at 564 DeKalb Ave in B
     <div class="signup-panel">
       <div>
         <p class="section-label">Email First</p>
-        <h2 id="signup-heading">Get the real opening date in your inbox.</h2>
+        <h2 id="signup-heading">Get the next show in your inbox.</h2>
         <p>
-          Email is where we’ll send timing changes, first-night details, and early looks at the drinks, food, and music.
+          Sign up for music announcements, special events, and news from Fresh Pops.
         </p>
       </div>
       <div class="square-signup" aria-label="Email signup">
@@ -121,8 +120,8 @@ description: Fresh Pops is a music-first neighborhood bar at 564 DeKalb Ave in B
 
   <section class="latest-update container" aria-labelledby="latest-update-heading">
     <div class="latest-update-header">
-      <p class="section-label">Progress Log</p>
-      <h2 id="latest-update-heading">Latest from the build</h2>
+      <p class="section-label">News from Fresh Pops</p>
+      <h2 id="latest-update-heading">Latest update</h2>
     </div>
 
     {% if latest_update %}
@@ -138,8 +137,8 @@ description: Fresh Pops is a music-first neighborhood bar at 564 DeKalb Ave in B
       </article>
     {% else %}
       <article class="latest-update-card">
-        <h3>First build update is coming soon.</h3>
-        <p>We’ll post timing changes, build progress, and opening details here.</p>
+        <h3>More updates are coming soon.</h3>
+        <p>We’ll post news from the bar here.</p>
       </article>
     {% endif %}
   </section>
@@ -152,15 +151,15 @@ description: Fresh Pops is a music-first neighborhood bar at 564 DeKalb Ave in B
       </div>
       <div>
         <p>
-          Fresh Pops is a neighborhood bar at 564 DeKalb Ave in Bed-Stuy. The plan is simple:
+          Fresh Pops is a neighborhood bar at 564 DeKalb Ave in Bed-Stuy. The idea is simple:
           strong drinks, food worth ordering, and music that sounds good in the room.
-          We are not open yet. Hours and first-week programming will go out once they are locked.
+          Come for a drink, stay for the music.
         </p>
       </div>
     </div>
   </section>
 
-  <section class="placeholder container" aria-labelledby="placeholder-heading">
+  <section id="visit" class="placeholder container" aria-labelledby="placeholder-heading">
     <div class="placeholder-card">
       <p class="section-label">Address + Directions</p>
       <h2 id="placeholder-heading">564 DeKalb Ave, Bed-Stuy, Brooklyn</h2>
