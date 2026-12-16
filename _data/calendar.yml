@@ -1,0 +1,20 @@
+# Public events only. Add a dated entry for each event; do not include private booking details.
+events:
+  - date: "2026-12-18"
+    time: "4 PM–2 AM"
+    title: "Grand opening"
+    type: "special"
+    note: "Our first Friday open to the public. Come by for a drink, a bite, and a listen."
+    opening: true
+  - date: "2026-12-19"
+    time: "4 PM–2 AM"
+    title: "Grand opening weekend"
+    type: "special"
+    note: "Join us for the first Saturday at Fresh Pops."
+    opening: true
+  - date: "2026-12-20"
+    time: "4 PM–midnight"
+    title: "Grand opening weekend"
+    type: "special"
+    note: "Come spend Sunday with us."
+    opening: true
