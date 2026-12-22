@@ -57,7 +57,7 @@ description: Fresh Pops is a music-first neighborhood bar at 564 DeKalb Ave in B
     <div class="hero-copy-wrap">
       <p class="eyebrow">564 DeKalb Ave, Bed-Stuy, Brooklyn</p>
       <h1 id="home-headline">
-        <span data-opening-headline>Grand opening<br>Dec 18–20.</span>
+        A music-first Bed-Stuy bar.
       </h1>
       <p class="hero-tagline">
         Maybe <span id="newsday-word" class="newsday-word">Tuesday</span> will be your good newsday.
@@ -72,16 +72,15 @@ description: Fresh Pops is a music-first neighborhood bar at 564 DeKalb Ave in B
         <li>Real updates by email</li>
       </ul>
 
-      <aside class="opening-guess opening-weekend" aria-label="Grand opening weekend hours">
-        <p class="opening-kicker">Grand opening weekend · December 18–20</p>
+      <aside class="opening-guess regular-hours" aria-label="Regular hours">
+        <p class="opening-kicker">Regular hours</p>
         <dl class="opening-hours">
-          {% for event in site.data.calendar.events %}
-            {% if event.opening %}
-              <div><dt>{{ event.date | date: "%A, %b %-d" }}</dt><dd>{{ event.time }}</dd></div>
-            {% endif %}
-          {% endfor %}
+          <div><dt>Monday</dt><dd>Closed</dd></div>
+          <div><dt>Tue–Thu</dt><dd>4 PM–midnight</dd></div>
+          <div><dt>Fri–Sat</dt><dd>4 PM–2 AM</dd></div>
+          <div><dt>Sunday</dt><dd>4 PM–midnight</dd></div>
         </dl>
-        <p class="opening-meta">564 DeKalb Ave, Brooklyn</p>
+        <p class="opening-meta">564 DeKalb Ave, Brooklyn<br><a href="{{ '/calendar/' | relative_url }}">Check holiday hours</a></p>
       </aside>
 
       <div class="hero-actions">
