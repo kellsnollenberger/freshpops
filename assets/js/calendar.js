@@ -1,4 +1,5 @@
 ---
+layout: null
 ---
 (function () {
   var month = document.getElementById('calendar-month');
