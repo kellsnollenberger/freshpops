@@ -3,7 +3,7 @@ layout: default
 title: Fresh Pops
 description: Fresh Pops is a music-first neighborhood bar at 564 DeKalb Ave in Bed-Stuy, Brooklyn. Drinks, food, and music. View the calendar and plan your visit.
 ---
-{% assign updates_sorted = site.updates | sort: 'date' | reverse %}
+{% assign updates_sorted = site.updates | where_exp: 'post', "post.title != 'Grand opening weekend'" | sort: 'date' | reverse %}
 {% assign latest_update = updates_sorted | first %}
 
 <main id="main">
