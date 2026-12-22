@@ -75,10 +75,9 @@ description: Fresh Pops is a music-first neighborhood bar at 564 DeKalb Ave in B
       <aside class="opening-guess regular-hours" aria-label="Regular hours">
         <p class="opening-kicker">Regular hours</p>
         <dl class="opening-hours">
-          <div><dt>Monday</dt><dd>Closed</dd></div>
-          <div><dt>Tue–Thu</dt><dd>4 PM–midnight</dd></div>
-          <div><dt>Fri–Sat</dt><dd>4 PM–2 AM</dd></div>
-          <div><dt>Sunday</dt><dd>4 PM–midnight</dd></div>
+          {% for rule in site.data.calendar.regular_hours %}
+          <div><dt>{{ rule.label | escape }}</dt><dd>{{ rule.hours | escape }}</dd></div>
+          {% endfor %}
         </dl>
         <p class="opening-meta">564 DeKalb Ave, Brooklyn<br><a href="{{ '/calendar/' | relative_url }}">Check holiday hours</a></p>
       </aside>
