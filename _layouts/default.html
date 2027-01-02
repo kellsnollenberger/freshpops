@@ -60,7 +60,7 @@
             <a href="{{ '/calendar/' | relative_url }}"{% if page.url contains '/calendar/' %} aria-current="page"{% endif %}>Calendar</a>
             <a href="{{ '/#visit' | relative_url }}">Visit</a>
             <a href="{{ '/updates/' | relative_url }}">Updates</a>
-            <a href="{{ '/careers/' | relative_url }}"{% if page.url contains '/careers/' %} aria-current="page"{% endif %}>Work With Us</a>
+            {% comment %}<a href="{{ '/careers/' | relative_url }}"{% if page.url contains '/careers/' %} aria-current="page"{% endif %}>Work With Us</a>{% endcomment %}
             <a href="{{ site.instagram_url }}" target="_blank" rel="noreferrer noopener">Instagram</a>
             <a href="{{ '/#signup' | relative_url }}">Join Email</a>
           </nav>
@@ -89,7 +89,7 @@
           <a href="{{ '/calendar/' | relative_url }}">Calendar</a>
           <a href="{{ '/#visit' | relative_url }}">Visit</a>
           <a href="{{ '/updates/' | relative_url }}">Read updates</a>
-          <a href="{{ '/careers/' | relative_url }}">Work With Us</a>
+          {% comment %}<a href="{{ '/careers/' | relative_url }}">Work With Us</a>{% endcomment %}
           <a href="{{ site.instagram_url }}" target="_blank" rel="noreferrer noopener">Instagram</a>
           <a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a>
           <a href="{{ '/#signup' | relative_url }}">Join email list</a>
