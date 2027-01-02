@@ -19,3 +19,5 @@ We're slowly working in performances that seem to make sense for the space. Once
 In the meantime, we have some other types of events that we'll hopefully be booking soon, including potentially some events for singles and some listening events in the back room.
 
 We also want to thank everybody who has come out to support the bar already. We already have some regulars, which is super fun. I love seeing my friends come in and experience the space for the first or second time, but nothing has made me happier than having total strangers come in and adopt Pops as their second home.
+
+And thanks for being on our newsletter!
